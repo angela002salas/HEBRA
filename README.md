@@ -1,5 +1,5 @@
-# tienda Online
-## nombre: HEBRA
+# Tienda online
+## Nombre: HEBRA
 
 Este proyecto es una tienda online de productos para tejer.
 El desarrollo puede ser utilizado siempre y cuando se cite al autor.
