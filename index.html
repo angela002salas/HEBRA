@@ -43,12 +43,22 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+<!-- Carrito de compras -->
+  <!-- AGREGADO: ICONO CARRITO DE COMPRA -->
+    <div class="header-carry">
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        <span class="cart-trigger__label">Carrito</span>
+        <span class="cart-trigger__count" id="cart-count">0</span>
+      </button>
+
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+</div>
 </div>
 </header>
 
@@ -83,7 +93,7 @@
         <div class="media-card__shade" aria-hidden="true"></div>
 
         <div class="media-card__content">
-          <p class="media-card__number"> Estambres</p>
+          <p class="media-card__number"> HISTORIA</p>
           <h2 class="media-card__title">Hechos<br>por manos mexicanas</h2>
           <a class="media-card__link" href="#contacto">historia<span aria-hidden="true">↗</span></a>
         </div>
@@ -110,8 +120,8 @@
 
         <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
-          <p class="media-card__number"> HEBRA</p>
-          <h2 class="media-card__title">FIRBAS<br>QUE SE SIENTEN NATURALES</h2>
+          <p class="media-card__number"> PRODUCTOS</p>
+          <h2 class="media-card__title">FIRBAS<br>que se sienten naturales</h2>
           <a class="media-card__link" href="#contacto">Productos <span aria-hidden="true">↗</span></a>
         </div>
 
@@ -133,7 +143,7 @@
         <div class="media-card__shade" aria-hidden="true"></div>
         <div class="media-card__content">
           <p class="media-card__number">COLORES</p>
-          <h2 class="media-card__title">EXTRAIDOS DE<br>LA NATURALEZA MEXICANA</h2>
+          <h2 class="media-card__title">EXTRAIDOS<br>de la naturaleza mexicana</h2>
           <a class="media-card__link" href="#contacto">Ver proyectos <span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -144,10 +154,10 @@
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
           <i class="fa-solid fa-bookmark" aria-hidden="true"></i> Todos
         </button>
-        <button class="category-pill" type="button" data-category="hilaza-de-algodón" role="tab" aria-selected="false">
-          <i class="fa-solid fa-hand-holding-droplet" aria-hidden="true"></i> Hilaza de Algodón
+        <button class="category-pill" type="button" data-category="hilazas" role="tab" aria-selected="false">
+          <i class="fa-solid fa-hand-holding-droplet" aria-hidden="true"></i> Hilazas
         </button>
-        <button class="category-pill" type="button" data-category="Estambres" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="estambres" role="tab" aria-selected="false">
           <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Estambres
         </button>
         <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
@@ -157,6 +167,8 @@
 
 
 <!--============== SECCIÓN PARA EL CARRITO DE COMPRAS ==============-->
+    <div class="hebra-grid" id="hebra-grid"></div>
+
 
 <!--============== SECCIÓN PARA PROMOCIONES, OFERTAS O NOTICIAS ==============-->
 <section id="contacto" class="newsletter">
@@ -175,13 +187,42 @@
 
   </main>
   
+<!-- IMPORTANTE: CARRITO DE COMPRAS -->
+ <div class="cart-hebra" id="cart-hebra" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-hebra-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="cart-hebra-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-hebra-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
 <!--============== SECCIÓN FOOTER ==============-->
 <footer class="footer-hebra">
 <!-- logo del footer -->
 <div class="container footer-grid">
     <!-- Logo -->
     <div class="footer-logo">
-      <img src="img/logo1.png" alt="LOGO-hebra" width="50" height="50"/>
+      <img src="img/logo1.png" alt="LOGO-hebra" width="200" height="200"/>
       </div>
 <!-- Enlaces -->
 <div class="footer-links">
@@ -221,7 +262,7 @@
   </div>
   <!-- COPYRIGHTS -->
    <div class="footer-bottom">
-      <div class="container">&copy; <span id="anio"></span> HEBRA</div>
+      <div class="container">&copy; <span id="anio"></span> HEBRA todos los derechos reservados</div>
     </div>
 
 </footer>

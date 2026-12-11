@@ -126,3 +126,79 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// menú de estambres e hilazas //
+const productoshebra = [
+    {
+      id: 1,
+      nombre: "Madeja de hilaza de Algodón Orgánico",
+      categoria: "hilazas",
+      etiqueta: "Hilazas",
+      image: "img/1.png",
+      descripcion: "Hilaza de algodón orgánico, ideal para artesanías y confecciones.",
+      precio: 145
+    },
+    {
+      id: 2,
+      nombre: "Gancho de acero inoxidable",
+      categoria: "extras",
+      etiqueta: "Ganchos & Extras",
+      image: "img/2.png",
+      descripcion: "Gancho de acero inoxidable, ideal para artesanías y confecciones.",
+      precio: 105
+    },
+    {
+      id: 3,
+      nombre: "Estambre sintetico de alta calidad",
+      categoria: "estambres",
+      etiqueta: "Estambres",
+      image: "img/3.png",
+      descripcion: "Estambre sintético de alta calidad, ideal para artesanías y confecciones.",
+      precio: 115
+    },
+    {
+      id: 4,
+      nombre: "Agujas rectas de acero inoxidable",
+      categoria: "extras",
+      etiqueta: "Ganchos & Extras",
+      image: "img/4.png",
+      descripcion: "Agujas rectas de acero inoxidable, ideal para artesanías y confecciones.",
+      precio: 130
+    },
+    {
+      id: 5,
+      nombre: "Trapillo de algodón reciclado",
+      categoria: "hilazas",
+      etiqueta: "Hilazas",
+      image: "img/5.png",
+      descripcion: "Trapillo de algodón reciclado, ideal para artesanías y confecciones.",
+      precio: 65
+    },
+    {
+      id: 6,
+      nombre: "Madeja de estambre de colores naturales",
+      categoria: "estambres",
+      etiqueta: "Estambres",
+      image: "img/6.png",
+      descripcion: "Madeja de estambre de colores naturales, ideal para artesanías y confecciones.",
+      precio: 75
+    },
+    {
+      id: 7,
+      nombre: "Madeja de estambre colore verde natural",
+      categoria: "estambres",
+      etiqueta: "Estambres",
+      image: "img/7.png",
+      descripcion: "Madeja de estambre de colores naturales, ideal para artesanías y confecciones.",
+      precio: 75
+    },
+    {
+      id: 8,
+      nombre: "Madeja de estambre de colores vivos, pintado naturalmente",
+      categoria: "estambres",
+      etiqueta: "Estambres",
+      image: "img/8.png",
+      descripcion: "Madeja de estambre de colores vivos, pintado naturalmente, ideal para artesanías y confecciones.",
+      precio: 75
+    }
+  ];
